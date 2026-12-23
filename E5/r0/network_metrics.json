@@ -1,0 +1,17 @@
+{
+  "nodes": 900,
+  "undirected_edges": 1740,
+  "directed_edges": 3480,
+  "degree2": 4,
+  "degree3": 112,
+  "degree4": 784,
+  "mean_degree": 3.8666666666666667,
+  "degree_excess": 2.8988505747126436,
+  "nonbacktracking_rho": 2.9709843422926503,
+  "eigen_residual": 3.745964776972752e-13,
+  "power_iterations": 852,
+  "gamma": 0.1,
+  "beta_at_Rnb_one": 0.04828621731118285,
+  "beta_at_Rdegree_one": 0.050028752156411734,
+  "interpretation": "R0_NB and R0_degree are branching approximations, not an exact finite-lattice threshold"
+}

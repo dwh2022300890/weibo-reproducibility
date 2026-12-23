@@ -1,0 +1,8 @@
+{
+  "python": "3.12.10",
+  "numpy": "2.5.4",
+  "source_snapshot_sha256": "7e0711a9bc4b0508ed49badf45509701cdd538f7e571c9c494eb2c10ba9f9d24",
+  "snapshot_matches_reference_inputs": true,
+  "vectorized_max_absolute_error": 0.0020857692307694187,
+  "all_endpoint_analytic_checks_passed": true
+}

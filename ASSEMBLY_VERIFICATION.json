@@ -1,0 +1,147 @@
+{
+  "assembly_utc": "2026-12-23T04:56:30.558916+00:00",
+  "baseline_zip_sha256": "e2e3c35667b21255f33274278e9ddb21f4806344eede74f1198f80d9981f63de",
+  "supplied_newer_readme_sha256": "ac56b0088a13e8fc9ebf06e94ea0a3fbf190ef24fd2fb6be51afda5674029f64",
+  "protected_documents_unchanged": true,
+  "historical_files_retained_byte_identical": 66,
+  "legacy_h2_curve_unchanged": true,
+  "primary_F2_CSVs": 4,
+  "python_files_syntax_only_checked": [
+    "E5/equal_duration/compare_delay.py",
+    "E5/equal_duration/equal_duration.py",
+    "E5/equal_duration/simulate.py",
+    "E5/figure9/plot_figure9.py",
+    "E5/figure9/simulate.py",
+    "E5/figure9/summarize.py",
+    "E5/neighborhood/adjusted_regression/analyze.py",
+    "E5/neighborhood/adjusted_regression/archived_simulate.py",
+    "E5/neighborhood/adjusted_regression/instrumented_simulate.py",
+    "E5/neighborhood/adjusted_regression/run.py",
+    "E5/neighborhood/neighborhood_simulation.py",
+    "E5/neighborhood/reference_simulate.py",
+    "E5/neighborhood/run_zip.py",
+    "E5/r0/calculate_verify.py",
+    "E5/r0/reference_simulate.py",
+    "empirical_f/fit_empirical.py",
+    "empirical_f/model_basis.py",
+    "empirical_f/plot_empirical.py",
+    "empirical_f/prepare_empirical.py",
+    "empirical_f/summarize_age.py",
+    "F2/code/export_review_archived.py",
+    "F2/code/previous_ppml/cluster_worker.py",
+    "F2/code/previous_ppml/finalize_clusters.py",
+    "F2/code/previous_ppml/fit_ppml.py",
+    "F2/code/previous_ppml/model_basis.py",
+    "F2/code/zero_bin_diagnostics/audit.py",
+    "F2/code/zero_bin_diagnostics/finish.py",
+    "F2/code/zero_bin_diagnostics/support.py",
+    "F2/code/zero_indicator_ppml/cluster_worker.py",
+    "F2/code/zero_indicator_ppml/finalize_clusters.py",
+    "F2/code/zero_indicator_ppml/fit_ppml.py",
+    "F2/code/zero_indicator_ppml/model_basis.py",
+    "figure1/plot_figure1.py",
+    "figure1/recalculate.py",
+    "figure2a/plot_figure2a.py",
+    "figure3a/plot_fig3a.py",
+    "figure3a/recalculate_fig3a.py",
+    "figure3a/reference/estimate_groups.py",
+    "figure3a/reference/prepare_groups.py",
+    "sir_d6/run.py",
+    "sir_d6/simulate.py",
+    "sir_d6/summarize.py"
+  ],
+  "scientific_scripts_or_plotting_commands_executed": false,
+  "fit_or_simulation_rerun": false,
+  "github_push_publish_or_document_edit": false,
+  "adjusted_slope_source_recovered": true,
+  "recovered_archive_sha256": "992df681c8f315ed4760d4008f26daf4e198dd05cc922284eba0b95b9dc61f53",
+  "recovered_archive_members_byte_identical": 10,
+  "complete_slope_rows": 72,
+  "cited_slope_rows": [
+    12,
+    36,
+    59,
+    60
+  ],
+  "retained_zero_crossing_rows": [
+    11,
+    35
+  ],
+  "synthetic_paired_source_rows": 37800,
+  "previous_candidate_retained_unchanged": true,
+  "retained_E7_E8_normal_intervals_unchanged": true,
+  "recovered_grouped_intervals": "whole-replicate bootstrap; 5000 draws",
+  "recovered_slope_intervals": "whole-replicate cluster sandwich; Student t df=199",
+  "release_version": "v3",
+  "release_check_utc": "2026-12-23T05:13:04.160049+00:00",
+  "release_base_filename": "Weibo_Reproducibility_GitHub_Candidate_v2.zip",
+  "release_base_sha256": "b19900bd20ddc2ae343394e45f1dab4d8421704d2d06064c27b19da2369e9ad1",
+  "F2_reference_result_CSVs_byte_identical": true,
+  "E5_3_archived_result_tables_byte_identical": true,
+  "documented_release_adaptations": {
+    "F2/code/previous_ppml/finalize_clusters.py": "v3: guard optional deliver.py export with is_file(); keep check=True for present-script failures; cluster/inference prefix unchanged",
+    "README.md": "v3: reader-facing release wording, relative directory links, optional historical export and precise preservation statements",
+    "F2/ARCHIVED_ATTACHMENT_README.md": "v3: historical attachment label, root README entry, CHECK_RESULTS.csv link and corrected source-copy claim",
+    "figure3a/figure3a_bins.csv": "v3: remove only actual_posts_min and actual_posts_max; retain other cells, row order, plotting source and figures"
+  },
+  "public_figure3a_removed_columns": [
+    "actual_posts_max",
+    "actual_posts_min"
+  ],
+  "public_figure3a_remaining_cells_and_order_preserved": true,
+  "figure3a_plot_source_unchanged": true,
+  "historical_optional_export_guard": [
+    {
+      "present": false,
+      "mocked_failure": false,
+      "calls": 0,
+      "error_propagated": false,
+      "message": "Optional historical export skipped: deliver.py is not present. Cluster summaries, curves, and confidence intervals are complete.",
+      "actual_subprocess_executed": false
+    },
+    {
+      "present": true,
+      "mocked_failure": false,
+      "calls": 1,
+      "error_propagated": false,
+      "message": "",
+      "actual_subprocess_executed": false
+    },
+    {
+      "present": true,
+      "mocked_failure": true,
+      "calls": 1,
+      "error_propagated": true,
+      "message": "",
+      "actual_subprocess_executed": false
+    }
+  ],
+  "README_relative_links": [
+    {
+      "readme": "F2/ARCHIVED_ATTACHMENT_README.md",
+      "target": "../README.md",
+      "exists": true
+    },
+    {
+      "readme": "F2/ARCHIVED_ATTACHMENT_README.md",
+      "target": "../CHECK_RESULTS.csv",
+      "exists": true
+    },
+    {
+      "readme": "F2/ARCHIVED_ATTACHMENT_README.md",
+      "target": "../README.md",
+      "exists": true
+    },
+    {
+      "readme": "README.md",
+      "target": "F2/aggregates/",
+      "exists": true
+    },
+    {
+      "readme": "README.md",
+      "target": "E5/neighborhood/adjusted_regression/",
+      "exists": true
+    }
+  ],
+  "original_source_hashes_preserved": true
+}

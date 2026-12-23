@@ -1,0 +1,4 @@
+﻿model,population,n,observed_mean,fitted_mean,ci95_low,ci95_high
+original PPML,actual zero-bin records; equal record weights,15034,1.7700545430357855,0.005015605329784732,0.00037189360004049915,0.06764380140294292
+original PPML,full model time standardization; equal record weights,319243117,,0.0047148356220178215,0.00034959106143993556,0.06358765253060548
+PPML plus zero indicator,actual zero-bin records; equal record weights,15034,1.7700545430357855,1.7700545430357855,0.7663038250160901,4.0885781631793865

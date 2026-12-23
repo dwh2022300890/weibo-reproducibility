@@ -1,0 +1,4 @@
+﻿group,all_activity_users,unique_posts,unique_original_posts,mean_user_originality,eligible_repost_users,eligible_reposts,common_support_repost_users,common_support_reposts,users_outside_eligible_repost_sample,users_outside_common_support,shared_users_unmatched,shared_users_post_count_mismatches,shared_users_group_mismatches,previous_group_totals_users,previous_group_totals_support_users
+low,14178101,22583161,15473543,0.6870573146573018,4777385,6623590,4511346,6184752,9400716,9666755,0,0,0,14178101,4511346
+middle,12584864,192691135,107725281,0.6074244353599958,8397346,81811769,8206514,75311255,4187518,4378350,0,0,0,12584864,8206514
+high,1869919,356060377,119999103,0.36571451389396126,1770637,227556892,1764630,211218468,99282,105289,0,0,0,1869919,1764630

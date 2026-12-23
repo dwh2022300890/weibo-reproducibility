@@ -1,0 +1,2 @@
+﻿heat_bin,heat_lower,reposts,unique_originals,observed_mean,adjusted_mean,se,ci95_low,ci95_high,old_adjusted_mean,interpretation
+-1,0,15034,11012,1.7700545430357855,1.6639102344417938,0.7109868148340712,0.7201326656781366,3.844565592192661,-2.038951818592569,Not a reliable actual zero-bin mean; incomplete common time support

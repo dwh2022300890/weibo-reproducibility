@@ -1,0 +1,32 @@
+﻿item,status,detail
+F2 updated low-to-middle contrast,verified,"+1.488315 [1.420934,1.555695], simultaneous 95%; matches native Table F2"
+Native Table F2 r_zhuan cell,verified,Native Word Table F2 checked directly
+F6 own-time zero mean,verified,"1.770055 [0.766304,4.088578], 15034 reposts / 11012 originals"
+Native Table F6 own-time cell,verified,Observed and fitted own-time means kept separate from full-time standardized curve
+F5 all positive bins,verified,"All 20 rows match native Table F5: counts, originals, observed mean, standardized mean and CI"
+r_zhuan sample reconciliation,verified,"319,243,117 model records = positive-bin records + 15,034 actual-zero-bin records"
+Prespecified high range unsupported,verified,No extrapolation to k=20
+Legacy negative output retained,verified,Legacy CSV unchanged in its original path
+Figure3a full-user denominator,verified,"28,632,884 users; no author/post identifier rows included"
+Figure3a tail support,verified,8192+ has three users; descriptive only
+Figure3 group reconciliation,verified,Zero posting-count and group-assignment mismatches for matched users
+Figure3 common support denominator,verified,"14,482,490 common-support users"
+E7 shared_minus_independent,verified,"beta_R=.30, beta_O=.50; 200 paired realizations; matches Table E7"
+E7 frozen_minus_independent,verified,"beta_R=.30, beta_O=.50; 200 paired realizations; matches Table E7"
+E2 equal-duration paired effect,verified,100 paired realizations; matches Table E2
+R0 formal Monte Carlo trial counts,verified,Formal archive only; no 100/10-trial smoke-test files staged
+Table E5 isolated-edge coverage,verified,All three theoretical probabilities are inside corresponding pointwise 95% Monte Carlo intervals
+Readable E5 table versus formal source,verified,Readable three-beta table matches full formal source exactly
+E5.3 four cited adjusted slopes,verified,All four rounded estimates and cluster intervals match the archived CSV and current native Word text
+E5.3 non-significant comparison retention,verified,Both shared-minus-independent zero-crossing intervals at beta_R .15 and .30 retained
+Recovered complete slope table,verified,"All 72 rows retained byte-identical, not a four-row selective export"
+Recovered synthetic input coverage,verified,"37800 unique paired source rows, 200 replicates, 21 beta_O values, three beta_R values and three repost sources"
+Recovered archived update provenance,verified,archived_simulate.py matches included reconstructed Figure9 simulate.py byte-for-byte
+Paired means versus interval methods,verified,All 126 means agree with retained legacy all-occupancy results; bootstrap and normal intervals labelled separately
+Recovered archive preservation,verified,All ten ZIP members copied byte-identical; no code executed
+v3 optional historical export,verified,"Only the final export call changed; isolated mocked guard checks cover absent, success and failure; no actual subprocess executed"
+v3 public Figure3a schema,verified,Only actual_posts_min/max removed; all other cells and row order preserved exactly; plotting source does not reference removed columns
+v3 README relative links,verified,All 5 Markdown relative links in README files resolve; no new commit URL inserted
+v3 provenance preservation,verified,Original source_sha256 values retained; changed distributed hashes and adaptation notes updated
+v3 result preservation,verified,"All F2 result CSVs, E5.3 slope tables, legacy reposts_vs_h2_curve.csv copies, plots and other Python sources unchanged"
+v3 scientific execution boundary,verified,"No fitting, cluster aggregation, bootstrap, simulation or plotting script imported or executed"

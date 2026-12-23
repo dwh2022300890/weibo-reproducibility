@@ -1,0 +1,19 @@
+{
+  "all_activity_users": 28632884,
+  "distinct_observed_posts": 571334673,
+  "distinct_original_posts": 243197927,
+  "distinct_reposts": 328136746,
+  "author_conflict_posts": 0,
+  "flag_conflict_posts": 31,
+  "invalid_user_rows": 0,
+  "invalid_count_rows": 0,
+  "wrong_hash_partition_rows": 0,
+  "eligible_repost_users": 14945368,
+  "common_support_users": 14482490,
+  "eligible_reposts": 315992251,
+  "common_support_reposts": 292714475,
+  "mismatch_users": 0,
+  "appendix_C_verified": true,
+  "full_activity_ledger_reused": true,
+  "duckdb_version": "2.0.0"
+}

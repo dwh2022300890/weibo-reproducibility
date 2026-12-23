@@ -1,0 +1,8 @@
+﻿component,locations,current_reference,status,public_capability,nonpublic_or_unlocated
+Updated F2 four primary CSVs,F2/aggregates,F2/F4/F5/F6; S18/S19,verified from existing outputs,"verify reported values, sample counts and curves",prepared private shards required for model refit and original-post cluster-score inference
+April Figure3a,figure3a,Main Figure3a; C.1/S5A/C3/C4,aggregates + source + unchanged reference figure,plot from aggregate CSV; verify group reconciliation,full author activity ledger and grouped outcomes required upstream
+Reconstructed Figure9,E5/figure9,Main Figure9; S14/E1,code + synthetic trials + aggregates,verify or resummarize archived synthetic trials,unavailable original legacy program is not replaced by the reconstruction
+Equal repost duration,E5/equal_duration,S15/E2,code + synthetic trials + aggregates,verify fixed-cutoff versus equal-follow-up paired contrasts,none for synthetic source replay; not run in assembly
+Neighborhood controls,E5/neighborhood,E.5.3/S14A/E7/E8,source + aggregate results,verify retained paired means/occupancy strata; recovered adjusted regression provided separately,earlier long-form trial schema omitted; recovered wide-form synthetic input included; interval methods differ
+Adjusted neighborhood slopes,E5/neighborhood/adjusted_regression,E.5.3 exploratory paragraph,recovered archive; four cited rows and both zero-crossing comparisons verified,"full 72-row CSV, archived regression script and paired synthetic input; no new simulation needed for re-analysis",none for this archived regression; no re-estimation performed
+R0,E5/r0,E.5.1/E.5.2/E5/E6,formal archived 200000/2000-trial validation,verify theory tables and archived Monte Carlo checks,no private Weibo input needed; not run in assembly

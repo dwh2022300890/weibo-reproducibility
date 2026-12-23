@@ -1,0 +1,25 @@
+beta_r,occupancy_group,contrast,beta_o_points,supportable_points,support_points,mean_difference_min,mean_difference_max,support_statement
+0.15,all,shared_minus_independent,21,21,21,-68.115,-0.22166666666666665,all supportable points exclude zero
+0.15,all,frozen_minus_independent,21,21,21,-11.141666666666667,-0.22166666666666665,all supportable points exclude zero
+0.15,0,shared_minus_independent,21,21,21,-67.43166666666667,-0.22166666666666665,all supportable points exclude zero
+0.15,0,frozen_minus_independent,21,21,21,-9.0625,-0.22166666666666665,all supportable points exclude zero
+0.15,1,shared_minus_independent,21,17,16,-158.66666666666666,-26.4,16 of 17 supportable points exclude zero
+0.15,1,frozen_minus_independent,21,17,16,-70.5625,-23.2,16 of 17 supportable points exclude zero
+0.15,2+,shared_minus_independent,21,16,16,-98.88888888888889,-57.57142857142857,all supportable points exclude zero
+0.15,2+,frozen_minus_independent,21,16,16,-80.0,-48.357142857142854,all supportable points exclude zero
+0.3,all,shared_minus_independent,21,21,21,-191.45333333333335,-0.5016666666666667,all supportable points exclude zero
+0.3,all,frozen_minus_independent,21,21,21,-51.875,-0.5016666666666667,all supportable points exclude zero
+0.3,0,shared_minus_independent,21,21,21,-187.11583333333334,-0.5016666666666667,all supportable points exclude zero
+0.3,0,frozen_minus_independent,21,21,21,-46.410833333333336,-0.5016666666666667,all supportable points exclude zero
+0.3,1,shared_minus_independent,21,17,17,-376.0,-104.6,all supportable points exclude zero
+0.3,1,frozen_minus_independent,21,17,17,-184.53846153846155,-45.8,all supportable points exclude zero
+0.3,2+,shared_minus_independent,21,16,16,-413.6666666666667,-227.71428571428572,all supportable points exclude zero
+0.3,2+,frozen_minus_independent,21,16,16,-310.6666666666667,-124.88888888888889,all supportable points exclude zero
+0.5,all,shared_minus_independent,21,21,21,-190.97833333333332,-0.35833333333333334,all supportable points exclude zero
+0.5,all,frozen_minus_independent,21,21,21,-60.93333333333333,-0.35833333333333334,all supportable points exclude zero
+0.5,0,shared_minus_independent,21,21,21,-183.39833333333334,-0.35833333333333334,all supportable points exclude zero
+0.5,0,frozen_minus_independent,21,21,21,-53.70166666666667,-0.35833333333333334,all supportable points exclude zero
+0.5,1,shared_minus_independent,21,17,17,-344.1333333333333,-91.2,all supportable points exclude zero
+0.5,1,frozen_minus_independent,21,17,17,-163.0,-35.8,all supportable points exclude zero
+0.5,2+,shared_minus_independent,21,16,16,-403.26666666666665,-223.33333333333334,all supportable points exclude zero
+0.5,2+,frozen_minus_independent,21,16,15,-232.33333333333334,-86.8,15 of 16 supportable points exclude zero

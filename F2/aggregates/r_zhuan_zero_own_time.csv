@@ -1,0 +1,2 @@
+﻿heat,heat_value,reposts,unique_originals,observed_mean,own_time_fitted_mean,own_time_ci95_low,own_time_ci95_high,prediction_population,weighting
+r_zhuan,0,15034,11012,1.7700545430357855,1.7700545430357855,0.7663038250160901,4.0885781631793865,actual zero-bin records with their own delay and age,equal repost weights

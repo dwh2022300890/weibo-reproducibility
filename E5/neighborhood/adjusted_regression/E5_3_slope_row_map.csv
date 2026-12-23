@@ -1,0 +1,7 @@
+﻿source_file,csv_line_including_header,neighborhood,controls,beta_r,outcome,change_per_10pp,ci_low,ci_high,n_sources,replicates,cited_in_E5_3,interval_contains_zero
+occupancy_slopes.csv,11,occupied_neighbors,same_run,0.15,shared_minus_independent,2.1357811808480034,-3.262904304534001,7.534466666230008,12600,200,False,True
+occupancy_slopes.csv,12,occupied_neighbors,same_run,0.15,frozen_minus_independent,-8.89112711395703,-12.560466774486994,-5.2217874534270665,12600,200,True,False
+occupancy_slopes.csv,35,occupied_neighbors,same_run,0.3,shared_minus_independent,-6.406764115645016,-16.94750225596536,4.133974024675327,12600,200,False,True
+occupancy_slopes.csv,36,occupied_neighbors,same_run,0.3,frozen_minus_independent,-22.12572816918724,-29.98304128857491,-14.268415049799572,12600,200,True,False
+occupancy_slopes.csv,59,occupied_neighbors,same_run,0.5,shared_minus_independent,-18.519916129388687,-26.893933810538698,-10.145898448238674,12600,200,True,False
+occupancy_slopes.csv,60,occupied_neighbors,same_run,0.5,frozen_minus_independent,-25.78039563711863,-32.30712734964205,-19.253663924595205,12600,200,True,False

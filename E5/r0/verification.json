@@ -1,0 +1,10 @@
+{
+  "source_transmits_on_recovery_step": true,
+  "new_infection_waits_until_next_update": true,
+  "failed_contact_can_retry_next_step": true,
+  "edge_monte_carlo_seed": 20261218,
+  "edge_trials": 200000,
+  "actual_code_trials_per_beta": 2000,
+  "actual_code_horizon": 120,
+  "all_deterministic_tests_passed": true
+}
